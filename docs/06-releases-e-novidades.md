@@ -21,6 +21,11 @@ release notes do TDN (espaço TChef). Última revisão: **setembro/2026**.
   `3.2410.0002` = out/2024.
 - Releases marcados como **Inovação** (novas funcionalidades) ou
   **Manutenção** (correções).
+- Linha mais recente observada no ambiente do Virtuoso: **`CW 4.AAMM.NNNN`**,
+  mesmo padrão ano/mês — `4.2605.0002` (mai/2026, verificada em 12/08/2026) e
+  `4.2609.0007` (set/2026, vista no rodapé da tela em 31/10/2026). O conteúdo
+  dos releases 4.x **não foi levantado** no TDN: confirmar lá antes de afirmar
+  novidades dessa linha.
 - Rastreabilidade no TDN: documentos técnicos ("DT") com prefixo
   **DVARHAN-** (antigos) e **DFOODCHEF-** (a partir do ciclo 3.23xx/3.24xx).
 - PDV tem versionamento próprio (ex.: 2.28.03 introduziu as APIs Mobile/
