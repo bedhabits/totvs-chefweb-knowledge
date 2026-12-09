@@ -81,19 +81,47 @@ release notes do TDN (espaço TChef). Última revisão: **setembro/2026**.
 
 ## 2025–2026
 
-- O produto segue ativo com releases publicados nas páginas de **Expedição
-  2025** e **Expedição 2026 Food Retaguarda** no TDN — a série de posts
-  mensais em produtos.totvs.com foi descontinuada, então **a consulta de
-  novidades recentes deve ser feita direto no TDN**:
-  https://tdn.totvs.com/display/public/TChef/Novidades+do+Release+TOTVS+Food+Services+(Linha+Chef)+Retaguarda
+- **Correção importante**: a revisão anterior desta página afirmava que a
+  série mensal de "Novidades" em produtos.totvs.com havia sido descontinuada
+  após nov/2024. Isso estava **errado** — a série voltou a aparecer, com post
+  confirmado para **outubro/2026**. Não achamos (ainda) posts de nov/dez de
+  2026 nem de todo o intervalo dez/2024–set/2026; provável lacuna de
+  indexação de busca, não ausência real de conteúdo.
+- O produto segue ativo com releases também publicados nas páginas de
+  **Expedição 2025** e **Expedição 2026 Food Retaguarda** no TDN.
 - **SPED Contribuições leiaute 019** obrigatório desde jan/2025.
-- **Reforma Tributária (IBS/CBS)**: 2026 é ano de transição — NF-e/NFC-e
-  ganham campos de IBS/CBS/Imposto Seletivo (NT 2025.002). A documentação
-  encontrada é dos produtos de backoffice TOTVS (Protheus/Datasul); o
-  tratamento específico na Linha Chef deve ser **confirmado no TDN/suporte**
-  antes de qualquer planejamento fiscal.
+
+### Outubro/2026 — Reforma Tributária e novo emissor fiscal
+- **Food Service – Linha Chef integrado ao TOTVS Emissão e Custódia**, novo
+  emissor fiscal da TOTVS — anunciado como parte da adequação do produto à
+  **Reforma Tributária (IBS/CBS)**. A integração promete emissão mais rápida
+  de cupom e publica os XMLs em um portal online; cupom pode ser impresso ou
+  enviado por e-mail ao cliente.
+- **Replicação de cadastros e regras fiscais pelo Administrador de
+  Franquias**: a matriz passa a replicar dados de cadastro e regras fiscais
+  para as lojas franqueadas por essa ferramenta (antes a replicação cobria
+  produtos/preços; agora inclui regra fiscal).
+- **Bloqueio de edição em pagamentos já compensados** (trava de integridade
+  financeira).
+- **Recebimento antecipado na comanda eletrônica**.
+- Redesenho da impressão de pedidos e contas (comandas/cupons).
+- Configuração de IBS/CBS (referência geral do grupo Emissão e Custódia,
+  não confirmada como idêntica na tela da Linha Chef): **IBS Estadual 0,1%**,
+  **CBS 0,9%**; campo **IBS Municipal não deve ser preenchido em 2026**.
+  Confirmar na tela real do seu ambiente antes de aplicar.
+
+- **Reforma Tributária (IBS/CBS) — visão geral**: 2026 é ano de transição —
+  NF-e/NFC-e ganham campos de IBS/CBS/Imposto Seletivo (NT 2025.002). Boa
+  parte da documentação encontrada é dos produtos de backoffice TOTVS
+  (Protheus/Datasul); o tratamento específico na Linha Chef passou a ter
+  fonte própria (Emissão e Custódia, acima), mas os detalhes de tela/regra
+  **ainda devem ser confirmados no TDN/suporte** antes de qualquer
+  planejamento fiscal.
 - Correções recentes documentadas no TDN incluem, por exemplo, recebimento
   via **PIX com QR Code** no PDV (DFOODCHEF-1195).
+- **Linha de versão observada em campo (ainda não documentada no TDN)**:
+  ver nota sobre `CW 4.AAMM.NNNN` acima — se corresponder ao mesmo esquema
+  da linha 3.x, `4.2605` = mai/2026 e `4.2609` = set/2026.
 
 ## ⚠️ Não confundir: "TOTVS Food Service" (sem "Linha Chef")
 
@@ -105,7 +133,9 @@ artigo "Descontinuação do TOTVS Food Service".
 
 ## Manutenção desta página
 
-1. Consultar o TDN (Novidades do Release Retaguarda → Expedição do ano).
+1. Consultar o TDN (Novidades do Release Retaguarda → Expedição do ano) e
+   https://produtos.totvs.com/food-service-linha-chef/ (a série mensal
+   voltou a publicar, pelo menos até out/2026 — não assumir que parou).
 2. Registrar aqui: versão, data, tipo (inovação/manutenção) e destaques.
 3. Adicionar novas fontes em `docs/99-fontes.md`.
 

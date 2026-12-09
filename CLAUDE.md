@@ -22,6 +22,7 @@ comportamento (papel, regras e fontes para escalar dúvidas) — e use a pasta
 | `docs/04-integracoes-e-apis.md` | iFood/delivery, TEF/POS, APIs públicas, fidelidade |
 | `docs/05-requisitos-tecnicos.md` | Instalação, requisitos, versionamento |
 | `docs/06-releases-e-novidades.md` | Evolução do produto (2023+) |
+| `docs/07-relatorios.md` | Catálogo de relatórios numerados, consulta por mesa/comanda, APIs de venda/fechamento |
 | `docs/99-fontes.md` | Todas as fontes oficiais (TDN, Central de Atendimento) |
 
 ## Tarefas típicas

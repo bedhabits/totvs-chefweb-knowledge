@@ -75,7 +75,41 @@ divergência, vale o TDN (documentação oficial TOTVS).
 - Janeiro/2023: https://produtos.totvs.com/food-service-linha-chef/varejo/linha-chef-em-janeiro-de-2023/
 - Agosto/2023: https://produtos.totvs.com/food-service-linha-chef/varejo/linha-chef-em-agosto-de-2023/
 - Março/2024: https://produtos.totvs.com/food-service-linha-chef/varejo/linha-chef-em-marco-de-2024/
-- Novembro/2024: https://produtos.totvs.com/food-service-linha-chef/varejo/linha-chef-em-novembro-de-2024/ (último post da série; novidades posteriores estão no TDN)
+- Novembro/2024: https://produtos.totvs.com/food-service-linha-chef/varejo/linha-chef-em-novembro-de-2024/
+- **Outubro/2026**: https://produtos.totvs.com/food-service-linha-chef/linha-chef-em-outubro-de-2026/
+  (a série **não** foi descontinuada — ver `docs/06`; dez/2024–set/2026 é
+  lacuna de busca, não confirmação de ausência de posts)
+- Índice de todos os posts da linha: https://produtos.totvs.com/produto/varejo/food-service-linha-chef/
+
+## Relatórios numerados (Central de Atendimento) — catálogo completo em `docs/07-relatorios.md`
+
+- Relatório 1 (Venda de Produtos, Curva ABC): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360048157353
+- Relatório 1 (versão alternativa): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360039077554
+- Relatório 2 (Comissões de Atendente): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360046966594
+- Relatório 3 (Faturamento por Tipo de Pagamento): https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500003067422
+- Relatório 9 (Produtos Cancelados): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360046911173
+- Relatório 21 (Contas a Pagar): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360047871253
+- Relatório 23 (Estoque de Produtos): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360046869934
+- Relatório 24 (Lista de Produtos): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360045596293
+- Relatório 27 (Cortesias): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360048420593
+- Relatório 31 (Descontos): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360048104993
+- Relatório 49 (Faturamento por Período): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360047535013
+- Relatório 56 (Sugestão de Produção/Compra): https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500002573521
+- Relatório 65 (Cupons): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360046832853
+- Relatório 66 (Venda de Produtos por Data e Hora): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360049649673
+- Relatório 87 (Registro Analítico de Movimento Diário): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360047353333
+- Relatório 131 (Auditoria de Estoque): https://centraldeatendimento.totvs.com/hc/pt-br/articles/360061984334
+- Propriedades dos Relatórios / Botão Imprimir: https://centraldeatendimento.totvs.com/hc/pt-br/articles/360049212254
+- Gerar Relatório WISR: https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043087833
+- DRE (Demonstrativo de Resultado do Exercício), TDN: https://tdninterno.totvs.com/display/public/TChef/DRE+-+Demonstrativo+de+Resultado+do+Exercicio
+- Índice de artigos da seção Chef Web: https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004488432-Chef-Web
+
+## Reforma Tributária / Emissão e Custódia (out/2026)
+
+- Novidades Linha Chef out/2026 (integração Emissão e Custódia, replicação fiscal via Administrador de Franquias): https://produtos.totvs.com/food-service-linha-chef/linha-chef-em-outubro-de-2026/
+- TOTVS Hotelaria/Emissão e Custódia — ficha técnica: https://produtos.totvs.com/ficha-tecnica/tudo-sobre-o-totvs-hotelaria-emissao-e-custodia/
+- TEC — ajuste cadastro tipos de serviço (Reforma Tributária): https://centraldeatendimento.totvs.com/hc/pt-br/articles/37328687734551
+- TEC — como inserir IBS/CBS na regra fiscal: https://centraldeatendimento.totvs.com/hc/pt-br/articles/42412686981015
 
 ## TDN — releases da retaguarda (Chef Web)
 

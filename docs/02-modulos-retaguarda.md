@@ -167,14 +167,19 @@ Atendimento).
 
 ## 5. Relatórios e indicadores
 
-Relatórios numerados do Chef Web (referência usada pelo suporte):
+Catálogo completo (22+ relatórios numerados, consulta por mesa/comanda,
+APIs de venda/fechamento) foi movido para **`docs/07-relatorios.md`** —
+consulte lá antes de responder dúvidas sobre relatórios específicos.
+
+Resumo dos mais usados:
 
 | Nº | Relatório | Conteúdo |
 |---|---|---|
-| 1 | Venda de Produtos | Vendas com filtros por grupo, subgrupo, fornecedor, período, loja, caixa |
+| 1 | Venda de Produtos | Vendas com filtros por grupo, subgrupo, fornecedor, período, loja, caixa; Curva ABC |
 | 35 | PIVOT — Análise de Vendas | Análise cruzada customizável (produto, categoria, período, operação) |
 | 63 | Dashboard Vendas por Tipo de Operação | Pré-pago, pós-pago, encomenda, tablet na mesa, delivery |
 | 65 | Cupons | Documentos fiscais emitidos (ECF/PED/CNFM/NF-e/NFC-e/SAT) |
+| 70 | DRE | Demonstrativo de Resultados, com filtro "Produtos Compostos CMV" |
 | 144 | Caixas Conciliados | Status de conciliação dos caixas |
 | 175 | Vendas Diárias de Produtos | Movimento diário por produto, com coluna de ticket médio |
 
